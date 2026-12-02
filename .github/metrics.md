@@ -1,6 +1,6 @@
 # Repository metrics
 
-> Automatically refreshed by GitHub Actions. Last update: 2026-12-01 07:17 UTC
+> Automatically refreshed by GitHub Actions. Last update: 2026-12-02 04:59 UTC
 
 | Metric | Value |
 | --- | ---: |
@@ -8,7 +8,7 @@
 | Forks | 4 |
 | Open issues | 0 |
 | Watchers | 0 |
-| Commits in the last 30 days | 99 |
+| Commits in the last 30 days | 96 |
 | Default branch | main |
 
 [View the repository on GitHub](https://github.com/DiwasKhatri07/LudoKing-Controller)
